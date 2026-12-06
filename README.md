@@ -10,7 +10,7 @@ libraries through `ctypes`; no other dependencies.
 pip install git+https://github.com/2AB5/Vaunix
 ```
 
-Requires Python 3.9+ and the Vaunix library for your platform (not included, see below).
+Requires Python 3.10+ and the Vaunix library for your platform (not included, see below).
 
 ## Usage
 

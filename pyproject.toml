@@ -7,7 +7,7 @@ name = "vaunix"
 dynamic = ["version"]
 description = "Python control of Vaunix Lab Brick BLX / LMS signal generators over USB and Ethernet"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 classifiers = [
     "Programming Language :: Python :: 3",
