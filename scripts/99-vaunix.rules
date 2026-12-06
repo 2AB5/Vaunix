@@ -1,0 +1,4 @@
+# USB access without root for Vaunix Lab Brick devices.
+# sudo cp 99-vaunix.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="usb", ATTRS{idVendor}=="041f", MODE="0666", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="041f", MODE="0666", TAG+="uaccess"
