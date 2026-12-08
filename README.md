@@ -44,6 +44,14 @@ which sweep continuously instead. Ethernet control is BLX only.
 | Sequence (BLX) | `load_sequence(steps, dwell_s)`, `start_sequence()`, `pause_sequence()`, `stop_sequence()` |
 | Device | `list_usb()`, `info`, `status()`, `save_settings()` |
 
+## Examples
+
+| Script | Shows |
+|---|---|
+| `examples/cw_pulse.py` | CW output, then 10 % duty-cycle pulse modulation (`--test` for simulated devices) |
+| `examples/stepped_sweep.py` | Instrument-timed stepped sweep, 9-10 GHz |
+| `examples/sequence.py` | 50-step frequency / power list, USB or Ethernet (BLX) |
+
 ## Command line
 
 ```
