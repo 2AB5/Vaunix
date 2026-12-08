@@ -28,3 +28,6 @@ version = { attr = "vaunix.__version__" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+vaunix = ["py.typed"]
